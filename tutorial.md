@@ -21,21 +21,37 @@ now you might be wondering, "do i have to open a terminal and run applications i
 this is more of a cheat sheet format than advanced documentation.
 
 super + d - open dmenu
+
 super + return - open a terminal
+
 super + left,down,up,right - move windows
+
 super + alt + left,down,up,right - resize windows
+
 super + tab - switch between windows quickly
+
 super + escape - kill the hotkey daemon (for configuration changes when you already have a terminal window open)
+
 super + 1,2,3,4,5 - toggle groups
+
 super + shift + 1,2,3,4,5 - assign a window to a group
+
 super + shift + return - remove a window from all groups
+
 super + shift + e - close a window
+
 super + f - fullscreen a window
+
 super + h,j,k,l - focus the closest window, left, down, up, or right of the current window
+
 super + shift + q,w,a,s - move a window to a corner 
+
 super + shift + space - center a window
+
 super + shift + left - tiling layout
+
 super + shift + right - spiral layout
+
 super + shift + up - floating layout
 
 ## window management
