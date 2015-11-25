@@ -2,7 +2,7 @@
 
 welcome, and thanks for using wmrc! before getting started, make sure that you've installed wmrc, and have gotten it to successfully start; this page covers usage.
 
-to start, wmrc is _insanely_ modular, and that's the idea. this merely covers the defaults and configuration.
+to start, wmrc is _insanely_ modular, and that's the idea. this merely covers the defaults.
 
 let's begin!
 
@@ -63,6 +63,6 @@ first off, what are these layouts?
 
 #### full
 
-the full layout can be activated by running `dytyl full`. it takes the existing window and makes it take up all of the screen, other than the panel and the defined gaps (which i'll get to later). first off, there's no indication that you're in full, only default/spiral/float. why? full is merely used before activating the default or spiral layout (it isn't used in floating) as otherwise it would only take up half of the screen; that's what the master window is, which i'll get to later. the full layout isn't meant to be activated, it's used in all other tiling layouts.
+the full layout can be activated by running `dytyl full`. it takes the existing window and makes it take up all of the screen, other than the panel and the defined gaps (which is covered in configuration). first off, there's no indication that you're in full, only default/spiral/float. why? full is merely used before activating the default or spiral layout (it isn't used in floating) as otherwise it would only take up half of the screen; that's what the master window is, which is covered in configuration. the full layout isn't meant to be activated, it's used in all other tiling layouts.
 
 # more coming soon!
